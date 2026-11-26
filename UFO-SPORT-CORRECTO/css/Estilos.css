@@ -1,0 +1,52 @@
+/* UFO-SPORT - ESTILOS BASICOS */
+body{font-family:Arial, sans-serif; background-color:#E8E8E8; margin:0; padding:0;}
+h1{color:#0000FF;}
+h2{color:#0000FF;}
+h3{color:#000;}
+
+/* LOGIN */
+#loginPantalla{padding:20px;}
+.logo-login{width:320px; background:white; border:3px solid black; display:block;}
+.sub{font-size:18px; font-weight:bold;}
+.caja-login{background:white; border:2px solid black; width:380px; padding:15px;}
+.caja-login input{width:90%; padding:8px; margin:5px 0; border:2px solid black;}
+.btn-rojo{background:#FF0000; color:white; font-weight:bold; padding:10px 25px; border:2px solid black; cursor:pointer; font-size:16px;}
+.btn-verde{background:#00AA00; color:white; font-weight:bold; padding:8px 18px; border:2px solid black; cursor:pointer;}
+.btn-gris{background:#CCCCCC; padding:8px; border:2px solid black; cursor:pointer; margin-top:5px;}
+.btn-salir{background:#FF0000; color:white; padding:8px 15px; border:2px solid black; cursor:pointer;}
+.grande{font-size:20px; padding:12px 30px;}
+.cuadro-amarillo{background:yellow; border:2px solid black; padding:10px; margin-top:15px; width:90%;}
+#errorLogin{color:red; font-weight:bold;}
+
+/* SISTEMA */
+header{background:#00CC00; border-bottom:4px solid black; padding:10px; display:flex; align-items:center; gap:15px;}
+.logo-header{width:110px; background:white; border:2px solid black;}
+header h1{margin:0; color:black; font-size:26px;}
+nav{background:#0000FF; padding:10px;}
+nav button{background:white; color:#0000FF; font-weight:bold; padding:8px 18px; border:2px solid black; cursor:pointer; margin-right:5px;}
+main{padding:15px;}
+.cuadros{display:flex; gap:10px; flex-wrap:wrap;}
+.cuadro{background:#00CC00; border:3px solid black; padding:15px; width:170px; text-align:center;}
+.cuadro2{background:#FFFF00;}
+.cuadro3{background:#00CCFF;}
+.fila{display:flex; gap:15px; margin-top:15px; flex-wrap:wrap;}
+.mitad{background:white; border:2px solid black; padding:12px; flex:1; min-width:250px;}
+.aside-rojo{background:#FF9999;}
+table{width:100%; border-collapse:collapse; background:white;}
+th,td{border:2px solid black; padding:8px; text-align:left;}
+th{background:#0000FF; color:white;}
+input,select{padding:7px; border:2px solid black; margin:3px;}
+.total{color:#FF0000; font-size:28px;}
+footer{background:#999999; color:white; text-align:center; padding:12px; margin-top:20px; font-weight:bold;}
+
+/* RESPONSIVE BASICO */
+@media (max-width:700px){
+  .logo-login{width:100%;}
+  .caja-login{width:95%;}
+  header{flex-direction:column; text-align:left; align-items:flex-start;}
+  nav button{display:block; width:100%; margin-bottom:5px;}
+  .cuadro{width:100%;}
+  .fila{flex-direction:column;}
+  table{display:block; overflow-x:auto;}
+  .total{font-size:22px;}
+}

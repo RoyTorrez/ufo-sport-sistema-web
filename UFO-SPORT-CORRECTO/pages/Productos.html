@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UFO-SPORT - Productos</title>
+<link rel="stylesheet" href="../css/estilos.css"><link rel="stylesheet" href="../css/responsive.css"></head>
+<body>
+<header><img src="../img/logo.jpg" class="logo-header" alt="UFO-SPORT"><div><h1>UFO-SPORT - ROPA UNISEX</h1><p>Sistema de Ventas | Usuario: <b id="nombreUsuario">admin</b></p></div><button class="btn-salir" onclick="salir()">Salir</button></header>
+<nav><a href="inicio.html" class="">Inicio</a><a href="productos.html" class="activo">Productos</a><a href="ventas.html" class="">Ventas</a><a href="clientes.html" class="">Clientes</a></nav>
+<main><section><h2>PRODUCTOS</h2><input type="text" id="buscarProd" placeholder="Buscar producto..." onkeyup="filtrarProductos()"><br><br><h3>Agregar Producto</h3>Nombre: <input type="text" id="nuevoNombre" placeholder="Ej: Polera Roja"> Precio (Bs.): <input type="number" id="nuevoPrecio" placeholder="80"> Stock: <input type="number" id="nuevoStock" placeholder="10"> <button class="btn-verde" onclick="agregarProducto()">Agregar Producto</button><br><br><table><thead><tr><th>ID</th><th>Producto</th><th>Precio (Bs.)</th><th>Stock</th><th>Accion</th></tr></thead><tbody id="tablaProductos"></tbody></table></section></main>
+<footer>UFO-SPORT - Ropa Unisex - El Alto - La Paz - Bolivia - 2026</footer>
+<script src="../js/script.js"></script></body></html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UFO-SPORT - Sistema de Ventas</title>
+<link rel="stylesheet" href="Estilos.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="loginPantalla">
+  <img src="UFO-ESPORT.jpg" class="logo-login" alt="UFO-SPORT">
+  <h1>SISTEMA DE VENTAS UFO-SPORT</h1>
+  <p class="sub">Ropa Unisex - El Alto - La Paz</p>
+
+  <div class="caja-login">
+    <h2>INICIO DE SESION</h2>
+    <label>Usuario:</label><br>
+    <input type="text" id="usuario" placeholder="Escribe tu usuario"><br>
+    <label>Contraseña:</label><br>
+    <input type="password" id="clave" placeholder="Escribe tu contraseña"><br>
+    <p id="errorLogin"></p>
+    <button class="btn-rojo" onclick="ingresar()">INGRESAR</button><br>
+    <button class="btn-gris" onclick="autocompletar()">Usar datos de prueba</button>
+
+    <div class="cuadro-amarillo">
+      <b>DATOS DE PRUEBA:</b><br>
+      Usuario: <b>GERENTE</b><br>
+      Contraseña: <b>6792205</b>
+    </div>
+  </div>
+</div>
+
+<!-- SISTEMA -->
+<div id="sistema" style="display:none;">
+  <header>
+    <img src="UFO-ESPORT.jpg" class="logo-header" alt="UFO-SPORT">
+    <div>
+      <h1>UFO-SPORT - ROPA UNISEX</h1>
+      <p>Sistema de Ventas | Usuario: <b id="nombreUsuario">admin</b></p>
+    </div>
+    <button class="btn-salir" onclick="salir()">Salir</button>
+  </header>
+
+  <nav>
+    <button onclick="mostrar('inicio')">Inicio</button>
+    <button onclick="mostrar('productos')">Productos</button>
+    <button onclick="mostrar('ventas')">Ventas</button>
+    <button onclick="mostrar('clientes')">Clientes</button>
+  </nav>
+
+  <main>
+    <!-- INICIO -->
+    <section id="inicio" class="seccion">
+      <h2>Bienvenido a UFO-SPORT!!</h2>
+      <p>Tienda de ropa unisex - Poleras, Buzos, Gorras y mas.</p>
+      <div class="cuadros">
+        <article class="cuadro"><h3 id="totalProd">0</h3><p>Total Productos</p></article>
+        <article class="cuadro cuadro2"><h3 id="totalVentas">0</h3><p>Total Ventas</p></article>
+        <article class="cuadro cuadro3"><h3 id="totalClientes">0</h3><p>Clientes</p></article>
+      </div>
+      <div class="fila">
+        <section class="mitad">
+          <h3>Productos Destacados</h3>
+          <ul id="destacados"></ul>
+        </section>
+        <aside class="mitad aside-rojo">
+          <h3>OFERTAS!!!</h3>
+          <p><b>Polera UFO 2x1</b></p>
+          <p>Buzo Unisex con descuento!!</p>
+          <p>Gorra UFO a solo 45 Bs.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- PRODUCTOS -->
+    <section id="productos" class="seccion" style="display:none;">
+      <h2>PRODUCTOS</h2>
+      <input type="text" id="buscarProd" placeholder="Buscar producto..." onkeyup="filtrarProductos()">
+      <br><br>
+      <h3>Agregar Producto</h3>
+      Nombre: <input type="text" id="nuevoNombre" placeholder="Ej: Polera Roja">
+      Precio (Bs.): <input type="number" id="nuevoPrecio" placeholder="80">
+      Stock: <input type="number" id="nuevoStock" placeholder="10">
+      <button class="btn-verde" onclick="agregarProducto()">Agregar Producto</button>
+      <br><br>
+      <table>
+        <thead><tr><th>ID</th><th>Producto</th><th>Precio (Bs.)</th><th>Stock</th><th>Accion</th></tr></thead>
+        <tbody id="tablaProductos"></tbody>
+      </table>
+    </section>
+
+    <!-- VENTAS -->
+    <section id="ventas" class="seccion" style="display:none;">
+      <h2>VENTAS - NUEVA VENTA</h2>
+      <p>Cliente: <input type="text" id="clienteVenta" placeholder="Nombre del cliente" value="Cliente General"></p>
+      Producto:
+      <select id="selectProducto"></select>
+      Cantidad: <input type="number" id="cantidadVenta" value="1" min="1">
+      <button class="btn-verde" onclick="agregarAlCarrito()">Agregar</button>
+      <br><br>
+      <table>
+        <thead><tr><th>Producto</th><th>Cantidad</th><th>Precio</th><th>Subtotal</th><th>Quitar</th></tr></thead>
+        <tbody id="tablaCarrito"></tbody>
+      </table>
+      <h2 class="total">TOTAL: <span id="totalVenta">0</span> Bs.</h2>
+      <button class="btn-rojo grande" onclick="finalizarVenta()">FINALIZAR VENTA</button>
+      <h3>Historial de Ventas</h3>
+      <ul id="historial"></ul>
+    </section>
+
+    <!-- CLIENTES -->
+    <section id="clientes" class="seccion" style="display:none;">
+      <h2>CLIENTES</h2>
+      Nombre: <input type="text" id="nuevoClienteNombre" placeholder="Nombre">
+      Telefono: <input type="text" id="nuevoClienteTel" placeholder="70000000">
+      <button class="btn-verde" onclick="agregarCliente()">Agregar Cliente</button>
+      <br><br>
+      <table>
+        <thead><tr><th>Nombre</th><th>Telefono</th><th>Ciudad</th><th>Accion</th></tr></thead>
+        <tbody id="tablaClientes"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    UFO-SPORT - Ropa Unisex - El Alto - La Paz - Bolivia - 2026
+  </footer>
+</div>
+
+<script src="Script.js"></script>
+</body>
+</html>

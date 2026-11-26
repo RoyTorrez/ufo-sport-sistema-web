@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UFO-SPORT - Ventas</title>
+<link rel="stylesheet" href="../css/estilos.css"><link rel="stylesheet" href="../css/responsive.css"></head>
+<body>
+<header><img src="../img/logo.jpg" class="logo-header" alt="UFO-SPORT"><div><h1>UFO-SPORT - ROPA UNISEX</h1><p>Sistema de Ventas | Usuario: <b id="nombreUsuario">admin</b></p></div><button class="btn-salir" onclick="salir()">Salir</button></header>
+<nav><a href="inicio.html" class="">Inicio</a><a href="productos.html" class="">Productos</a><a href="ventas.html" class="activo">Ventas</a><a href="clientes.html" class="">Clientes</a></nav>
+<main><section><h2>VENTAS - NUEVA VENTA</h2><p>Cliente: <input type="text" id="clienteVenta" placeholder="Nombre del cliente" value="Cliente General"></p>Producto: <select id="selectProducto"></select> Cantidad: <input type="number" id="cantidadVenta" value="1" min="1"> <button class="btn-verde" onclick="agregarAlCarrito()">Agregar</button><br><br><table><thead><tr><th>Producto</th><th>Cantidad</th><th>Precio</th><th>Subtotal</th><th>Quitar</th></tr></thead><tbody id="tablaCarrito"></tbody></table><h2 class="total">TOTAL: <span id="totalVenta">0</span> Bs.</h2><button class="btn-rojo grande" onclick="finalizarVenta()">FINALIZAR VENTA</button><h3>Historial de Ventas</h3><ul id="historial"></ul></section></main>
+<footer>UFO-SPORT - Ropa Unisex - El Alto - La Paz - Bolivia - 2026</footer>
+<script src="../js/script.js"></script></body></html>
